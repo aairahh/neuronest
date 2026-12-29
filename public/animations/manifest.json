@@ -1,0 +1,1291 @@
+{
+ "version": "53-anim/3.0",
+ "assets": [
+  {
+   "id": "pip-idle",
+   "kind": "lottie",
+   "file": "animations/pip-idle.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-idle.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-wave",
+   "kind": "lottie",
+   "file": "animations/pip-wave.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/pip-wave.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-talk",
+   "kind": "lottie",
+   "file": "animations/pip-talk.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-talk.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-listen",
+   "kind": "lottie",
+   "file": "animations/pip-listen.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-listen.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-celebrate",
+   "kind": "lottie",
+   "file": "animations/pip-celebrate.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 24,
+   "loop": false,
+   "variants": {
+    "standard": "animations/pip-celebrate.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-gentle-oops",
+   "kind": "lottie",
+   "file": "animations/pip-gentle-oops.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/pip-gentle-oops.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-point",
+   "kind": "lottie",
+   "file": "animations/pip-point.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-point.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-hatch",
+   "kind": "lottie",
+   "file": "animations/pip-hatch.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/pip-hatch.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-sleep",
+   "kind": "lottie",
+   "file": "animations/pip-sleep.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-sleep.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-breathe",
+   "kind": "lottie",
+   "file": "animations/pip-breathe.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-breathe.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-walk",
+   "kind": "lottie",
+   "file": "animations/pip-walk.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-walk.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "correct-sparkle",
+   "kind": "lottie",
+   "file": "animations/correct-sparkle.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/correct-sparkle.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "errorless-glow",
+   "kind": "lottie",
+   "file": "animations/errorless-glow.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/errorless-glow.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "confetti-warm",
+   "kind": "lottie",
+   "file": "animations/confetti-warm.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 24,
+   "loop": false,
+   "variants": {
+    "standard": "animations/confetti-warm.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "card-flip",
+   "kind": "lottie",
+   "file": "animations/card-flip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 24,
+   "loop": false,
+   "variants": {
+    "standard": "animations/card-flip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "matched-pair-glow",
+   "kind": "lottie",
+   "file": "animations/matched-pair-glow.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/matched-pair-glow.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "scene-crossfade",
+   "kind": "lottie",
+   "file": "animations/scene-crossfade.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/scene-crossfade.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "bubble-bloom",
+   "kind": "lottie",
+   "file": "animations/bubble-bloom.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/bubble-bloom.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "page-turn",
+   "kind": "lottie",
+   "file": "animations/page-turn.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 24,
+   "loop": false,
+   "variants": {
+    "standard": "animations/page-turn.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "nest-loading",
+   "kind": "lottie",
+   "file": "animations/nest-loading.lottie.json",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/nest-loading.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "pip-empty",
+   "kind": "lottie",
+   "file": "animations/pip-empty.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/pip-empty.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "unlock-sparkle",
+   "kind": "lottie",
+   "file": "animations/unlock-sparkle.lottie.json",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/unlock-sparkle.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-point-pip",
+   "kind": "lottie",
+   "file": "animations/prim-point-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-point-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-tap-pip",
+   "kind": "lottie",
+   "file": "animations/prim-tap-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-tap-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-grab-pip",
+   "kind": "lottie",
+   "file": "animations/prim-grab-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-grab-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-move-pip",
+   "kind": "lottie",
+   "file": "animations/prim-move-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-move-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-flip-pip",
+   "kind": "lottie",
+   "file": "animations/prim-flip-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-flip-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-wait-pip",
+   "kind": "lottie",
+   "file": "animations/prim-wait-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-wait-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-turn-pip",
+   "kind": "lottie",
+   "file": "animations/prim-turn-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-turn-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-stack-pip",
+   "kind": "lottie",
+   "file": "animations/prim-stack-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-stack-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-sort-pip",
+   "kind": "lottie",
+   "file": "animations/prim-sort-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-sort-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-wash-pip",
+   "kind": "lottie",
+   "file": "animations/prim-wash-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-wash-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "prim-look-pip",
+   "kind": "lottie",
+   "file": "animations/prim-look-pip.lottie.json",
+   "dims": [
+    1024,
+    1024
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/prim-look-pip.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-together",
+   "kind": "lottie",
+   "file": "animations/ns-together.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-together.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-clap",
+   "kind": "lottie",
+   "file": "animations/ns-clap.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-clap.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-match",
+   "kind": "lottie",
+   "file": "animations/ns-match.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-match.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-breathe",
+   "kind": "lottie",
+   "file": "animations/ns-breathe.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-breathe.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-peekaboo",
+   "kind": "lottie",
+   "file": "animations/ns-peekaboo.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-peekaboo.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-ball",
+   "kind": "lottie",
+   "file": "animations/ns-ball.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-ball.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-point",
+   "kind": "lottie",
+   "file": "animations/ns-point.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-point.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-book",
+   "kind": "lottie",
+   "file": "animations/ns-book.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-book.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ns-sort",
+   "kind": "lottie",
+   "file": "animations/ns-sort.lottie.json",
+   "dims": [
+    1080,
+    1352
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ns-sort.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "tap-ripple",
+   "kind": "sprite",
+   "file": "animations/tap-ripple.standard.sprite.png",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/tap-ripple.standard.sprite.png",
+    "cvi": "animations/tap-ripple.cvi.sprite.png",
+    "cvd": "animations/tap-ripple.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "wobble-gentle",
+   "kind": "sprite",
+   "file": "animations/wobble-gentle.standard.sprite.png",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/wobble-gentle.standard.sprite.png",
+    "cvi": "animations/wobble-gentle.cvi.sprite.png",
+    "cvd": "animations/wobble-gentle.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "star-collect",
+   "kind": "sprite",
+   "file": "animations/star-collect.standard.sprite.png",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/star-collect.standard.sprite.png",
+    "cvi": "animations/star-collect.cvi.sprite.png",
+    "cvd": "animations/star-collect.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "card-lift",
+   "kind": "sprite",
+   "file": "animations/card-lift.standard.sprite.png",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/card-lift.standard.sprite.png",
+    "cvi": "animations/card-lift.cvi.sprite.png",
+    "cvd": "animations/card-lift.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "card-drop",
+   "kind": "sprite",
+   "file": "animations/card-drop.standard.sprite.png",
+   "dims": [
+    512,
+    512
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/card-drop.standard.sprite.png",
+    "cvi": "animations/card-drop.cvi.sprite.png",
+    "cvd": "animations/card-drop.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "basket-bounce",
+   "kind": "sprite",
+   "file": "animations/basket-bounce.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/basket-bounce.standard.sprite.png",
+    "cvi": "animations/basket-bounce.cvi.sprite.png",
+    "cvd": "animations/basket-bounce.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "step-chevron",
+   "kind": "sprite",
+   "file": "animations/step-chevron.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/step-chevron.standard.sprite.png",
+    "cvi": "animations/step-chevron.cvi.sprite.png",
+    "cvd": "animations/step-chevron.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "progress-dots",
+   "kind": "sprite",
+   "file": "animations/progress-dots.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/progress-dots.standard.sprite.png",
+    "cvi": "animations/progress-dots.cvi.sprite.png",
+    "cvd": "animations/progress-dots.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "speaking-bars",
+   "kind": "sprite",
+   "file": "animations/speaking-bars.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/speaking-bars.standard.sprite.png",
+    "cvi": "animations/speaking-bars.cvi.sprite.png",
+    "cvd": "animations/speaking-bars.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "reward-star-fly",
+   "kind": "sprite",
+   "file": "animations/reward-star-fly.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": false,
+   "variants": {
+    "standard": "animations/reward-star-fly.standard.sprite.png",
+    "cvi": "animations/reward-star-fly.cvi.sprite.png",
+    "cvd": "animations/reward-star-fly.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "card-alive",
+   "kind": "sprite",
+   "file": "animations/card-alive.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/card-alive.standard.sprite.png",
+    "cvi": "animations/card-alive.cvi.sprite.png",
+    "cvd": "animations/card-alive.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-apple",
+   "kind": "sprite",
+   "file": "animations/alive-apple.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-apple.standard.sprite.png",
+    "cvi": "animations/alive-apple.cvi.sprite.png",
+    "cvd": "animations/alive-apple.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-cat",
+   "kind": "sprite",
+   "file": "animations/alive-cat.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-cat.standard.sprite.png",
+    "cvi": "animations/alive-cat.cvi.sprite.png",
+    "cvd": "animations/alive-cat.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-dog",
+   "kind": "sprite",
+   "file": "animations/alive-dog.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-dog.standard.sprite.png",
+    "cvi": "animations/alive-dog.cvi.sprite.png",
+    "cvd": "animations/alive-dog.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-bell",
+   "kind": "sprite",
+   "file": "animations/alive-bell.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-bell.standard.sprite.png",
+    "cvi": "animations/alive-bell.cvi.sprite.png",
+    "cvd": "animations/alive-bell.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-banana",
+   "kind": "sprite",
+   "file": "animations/alive-banana.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-banana.standard.sprite.png",
+    "cvi": "animations/alive-banana.cvi.sprite.png",
+    "cvd": "animations/alive-banana.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-grapes",
+   "kind": "sprite",
+   "file": "animations/alive-grapes.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-grapes.standard.sprite.png",
+    "cvi": "animations/alive-grapes.cvi.sprite.png",
+    "cvd": "animations/alive-grapes.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-carrot",
+   "kind": "sprite",
+   "file": "animations/alive-carrot.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-carrot.standard.sprite.png",
+    "cvi": "animations/alive-carrot.cvi.sprite.png",
+    "cvd": "animations/alive-carrot.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-blueberries",
+   "kind": "sprite",
+   "file": "animations/alive-blueberries.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-blueberries.standard.sprite.png",
+    "cvi": "animations/alive-blueberries.cvi.sprite.png",
+    "cvd": "animations/alive-blueberries.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-car",
+   "kind": "sprite",
+   "file": "animations/alive-car.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-car.standard.sprite.png",
+    "cvi": "animations/alive-car.cvi.sprite.png",
+    "cvd": "animations/alive-car.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-cow",
+   "kind": "sprite",
+   "file": "animations/alive-cow.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-cow.standard.sprite.png",
+    "cvi": "animations/alive-cow.cvi.sprite.png",
+    "cvd": "animations/alive-cow.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-sheep",
+   "kind": "sprite",
+   "file": "animations/alive-sheep.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-sheep.standard.sprite.png",
+    "cvi": "animations/alive-sheep.cvi.sprite.png",
+    "cvd": "animations/alive-sheep.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "alive-elephant",
+   "kind": "sprite",
+   "file": "animations/alive-elephant.standard.sprite.png",
+   "dims": [
+    256,
+    256
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/alive-elephant.standard.sprite.png",
+    "cvi": "animations/alive-elephant.cvi.sprite.png",
+    "cvd": "animations/alive-elephant.cvd.sprite.png"
+   }
+  },
+  {
+   "id": "ad-fit-01",
+   "kind": "lottie",
+   "file": "animations/ad-fit-01.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-fit-01.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-fit-02",
+   "kind": "lottie",
+   "file": "animations/ad-fit-02.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-fit-02.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-fit-03",
+   "kind": "lottie",
+   "file": "animations/ad-fit-03.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-fit-03.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-fit-04",
+   "kind": "lottie",
+   "file": "animations/ad-fit-04.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-fit-04.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-dai-01",
+   "kind": "lottie",
+   "file": "animations/ad-dai-01.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-dai-01.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-dai-02",
+   "kind": "lottie",
+   "file": "animations/ad-dai-02.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-dai-02.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-dai-03",
+   "kind": "lottie",
+   "file": "animations/ad-dai-03.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-dai-03.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-voc-01",
+   "kind": "lottie",
+   "file": "animations/ad-voc-01.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-voc-01.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-voc-02",
+   "kind": "lottie",
+   "file": "animations/ad-voc-02.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-voc-02.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-voc-03",
+   "kind": "lottie",
+   "file": "animations/ad-voc-03.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-voc-03.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-att-01",
+   "kind": "lottie",
+   "file": "animations/ad-att-01.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-att-01.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  },
+  {
+   "id": "ad-spk-01",
+   "kind": "lottie",
+   "file": "animations/ad-spk-01.lottie.json",
+   "dims": [
+    720,
+    720
+   ],
+   "fps": 12,
+   "loop": true,
+   "variants": {
+    "standard": "animations/ad-spk-01.lottie.json",
+    "cvi": "runtime-patch",
+    "cvd": "runtime-patch",
+    "gentle": "runtime-patch"
+   }
+  }
+ ]
+}
